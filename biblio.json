@@ -1,0 +1,51 @@
+{
+  "livres": [
+    {
+      "titre": "amour",
+      "auteur": "lauriane",
+      "annee": 2020,
+      "isbn": "123",
+      "disponible": true
+    },
+    {
+      "titre": "lune",
+      "auteur": "virane",
+      "annee": 1234,
+      "isbn": "4895",
+      "disponible": true
+    },
+    {
+      "titre": "bulle",
+      "auteur": "vera",
+      "annee": 2015,
+      "isbn": "4598",
+      "disponible": true
+    },
+    {
+      "titre": "amur\u00e9",
+      "auteur": "HAnnah",
+      "annee": 2021,
+      "isbn": "8945",
+      "disponible": false
+    },
+    {
+      "titre": "vivante",
+      "auteur": "Mirande",
+      "annee": 2018,
+      "isbn": "sd123",
+      "disponible": true
+    }
+  ],
+  "utilisateurs": [
+    {
+      "nom": "amour",
+      "id_utilisateur": 1,
+      "livres_empruntes": []
+    },
+    {
+      "nom": "brenda",
+      "id_utilisateur": 2,
+      "livres_empruntes": []
+    }
+  ]
+}
